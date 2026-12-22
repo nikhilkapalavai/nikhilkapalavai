@@ -1,6 +1,6 @@
 # Hi, I'm Nikhil
 
-I'm a Data Science student at the University of Georgia and an undergraduate research assistant at THINC Lab. My projects span AI, simulation, and interactive systems.
+I'm a Data Science student at the University of Georgia. My projects span AI, simulation, and interactive systems.
 
 ## Tools & technologies
 
