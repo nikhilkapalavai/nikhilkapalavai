@@ -5,7 +5,8 @@ I'm a Data Science student at the University of Georgia and an undergraduate res
 ## Tools & technologies
 
 - **Languages & databases:** Python, SQL, R, JavaScript, PostgreSQL
-- **Data science & machine learning:** pandas, NumPy, scikit-learn, XGBoost
+- **Data science & machine learning:** pandas, NumPy, scikit-learn, XGBoost, Jupyter, PyTorch, Matplotlib, Seaborn
+- **Data platforms:** Databricks, Snowflake
 - **AI & applications:** LangChain, Vertex AI, FastAPI, React
 
 ## Featured projects
