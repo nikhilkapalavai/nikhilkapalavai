@@ -17,4 +17,4 @@ I'm a Data Science student at the University of Georgia. My projects span AI, si
 | [BuildBuddy AI](https://github.com/nikhilkapalavai/UGA-Hacks11) | AI-powered PC part picker using Next.js, FastAPI, Gemini, and Vertex AI Search |
 | [Guardian](https://github.com/kolavihaan4/Guardian-app-spaceapps-2026) | Astronaut health monitoring for NASA Space Apps Challenge 2026 |
 | [UnderPressure](https://github.com/ethernetvan/UnderPressure) | A zombie-horde game that adapts difficulty to physiological state |
-| Orion | RAG-powered UGA course explorer; 4th place in the UGA Generative AI Competition |
+| [Orion](https://ugacogsci.github.io/semantic-course-map/) | RAG-powered UGA course explorer; 4th place in the UGA Generative AI Competition |
