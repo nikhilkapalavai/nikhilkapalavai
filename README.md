@@ -2,7 +2,11 @@
 
 I'm a Data Science student at the University of Georgia and an undergraduate research assistant at THINC Lab. My projects span AI, simulation, and interactive systems.
 
-**Tools:** Python, JavaScript, SQL, PostgreSQL, FastAPI, React, LangChain, and Vertex AI
+## Tools & technologies
+
+- **Languages & databases:** Python, SQL, R, JavaScript, PostgreSQL
+- **Data science & machine learning:** pandas, NumPy, scikit-learn, XGBoost
+- **AI & applications:** LangChain, Vertex AI, FastAPI, React
 
 ## Featured projects
 
