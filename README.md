@@ -6,6 +6,16 @@ I'm a Data Science student at the University of Georgia, graduating in May 2028.
 
 ## Projects
 
+### [Autonomous rover](https://github.com/nikhilkapalavai/autonomous-rover)
+
+An indoor robot, in simulation so far, that maps rooms with lidar, steers around moving obstacles, follows a person and takes typed commands such as "go to the desk, then come back".
+
+**Result:** in 300 busy rooms it had never seen, the project's own planner reached the goal without a collision 99.3% of the time. Nav2, the standard ROS 2 navigation software, managed 92.0%. The planner estimates how obstacles are moving and this Nav2 setup does not, which probably explains most of the gap.
+
+<img src="https://raw.githubusercontent.com/nikhilkapalavai/autonomous-rover/main/docs/media/avoid.gif" alt="Simulated rover crossing a room while orange obstacles move around it" width="420">
+
+`ROS 2` `Python` `Webots` `SLAM` `motion planning` `conformal prediction`
+
 ### [Old Milton Parkway](https://github.com/nikhilkapalavai/old-milton-parkway-ie-study) · [live site](https://nikhilkapalavai.github.io/old-milton-parkway-ie-study/)
 
 Georgia is widening a road in Alpharetta from four lanes to six. Would better signal timing have been enough? I rebuilt the road in a traffic simulation from the state's scanned engineering reports and optimized the signals for both versions.
@@ -42,3 +52,4 @@ Why do fast chargers fail in summer, and did a new pricing plan work? I cleaned 
 - **Data science and machine learning:** pandas, NumPy, scikit-learn, XGBoost, PyTorch, Matplotlib, Seaborn, Jupyter
 - **Data platforms:** PostgreSQL, SQLite, Databricks, Snowflake
 - **AI and applications:** LangChain, Vertex AI, FastAPI, React, Docker, GitHub Actions
+- **Robotics:** ROS 2, Nav2, Webots
