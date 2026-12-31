@@ -24,6 +24,14 @@ Georgia is widening a road in Alpharetta from four lanes to six. Would better si
 
 `Python` `SUMO` `OCR` `optimization` `React` `TypeScript` `GitHub Actions`
 
+### [Alpharetta Traffic Simulation](https://github.com/nikhilkapalavai/alpharetta-traffic-simulation)
+
+How busy will GA 400 be in the next few hours, and which mornings will jam? I trained a forecasting model on a year of real hourly traffic counts, along with weather forecasts, school calendars and concerts.
+
+**Result:** two hours ahead, its error was 18% lower than the best simple method, tested on nine months it had not seen. The project also has a small neural network that counts vehicles in live traffic camera pictures. On 15 cameras it had never seen, it came within 2.4 vehicles of a much larger detector.
+
+`Python` `SQL` `LightGBM` `PyTorch` `DuckDB` `computer vision`
+
 ### [Guardian](https://github.com/kolavihaan4/Guardian-app-spaceapps-2026) · team project, NASA Space Apps Challenge 2026
 
 A prototype health-monitoring website for astronauts. I worked on the ultrasound models, which outline the heart and the jugular vein, and on the server that runs them.
