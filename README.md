@@ -1,20 +1,44 @@
 # Hi, I'm Nikhil
 
-I'm a Data Science student at the University of Georgia. My projects span AI, simulation, and interactive systems.
+I'm a Data Science student at the University of Georgia, graduating in May 2028.
 
-## Tools & technologies
+**I'm looking for a Summer 2027 internship in data science, machine learning or software engineering.**
 
-- **Languages & databases:** Python, SQL, R, JavaScript, PostgreSQL
-- **Data science & machine learning:** pandas, NumPy, scikit-learn, XGBoost, Jupyter, PyTorch, Matplotlib, Seaborn
-- **Data platforms:** Databricks, Snowflake
-- **AI & applications:** LangChain, Vertex AI, FastAPI, React
+## Projects
 
-## Featured projects
+### [Old Milton Parkway](https://github.com/nikhilkapalavai/old-milton-parkway-ie-study) · [live site](https://nikhilkapalavai.github.io/old-milton-parkway-ie-study/)
 
-| Project | Focus |
-| --- | --- |
-| [Guardian](https://github.com/kolavihaan4/Guardian-app-spaceapps-2026) | Astronaut health monitoring for NASA Space Apps Challenge 2026 |
-| [UnderPressure](https://github.com/ethernetvan/UnderPressure) | A zombie-horde game that adapts difficulty to physiological state |
-| [Old Milton Parkway](https://github.com/nikhilkapalavai/old-milton-parkway-ie-study) | Traffic simulation in Python and SUMO testing whether a road needed six lanes ([live site](https://nikhilkapalavai.github.io/old-milton-parkway-ie-study/)) |
-| [BuildBuddy AI](https://github.com/nikhilkapalavai/UGA-Hacks11) | AI-powered PC part picker using Next.js, FastAPI, Gemini, and Vertex AI Search |
-| [Orion](https://ugacogsci.github.io/semantic-course-map/) | RAG-powered UGA course explorer; 4th place in the UGA Generative AI Competition |
+Georgia is widening a road in Alpharetta from four lanes to six. Would better signal timing have been enough? I rebuilt the road in a traffic simulation from the state's scanned engineering reports and optimized the signals for both versions.
+
+**Result:** timing alone was not enough. Six lanes cut average delay in the 2027 morning rush by 35%, from 109 to 71 seconds per vehicle. I ran 1,457 simulated hours of traffic to compare the designs.
+
+`Python` `SUMO` `OCR` `optimization` `React` `TypeScript` `GitHub Actions`
+
+### [Guardian](https://github.com/kolavihaan4/Guardian-app-spaceapps-2026) · team project, NASA Space Apps Challenge 2026
+
+A prototype health-monitoring website for astronauts. I worked on the ultrasound models, which outline the heart and the jugular vein, and on the server that runs them.
+
+**Result:** the heart model estimates ejection fraction, a measure of how well the heart pumps, with an average error of 6.0 percentage points. Calculating it directly from the outlines gives 9.2. Both were cross-validated on the same 442 patients.
+
+`PyTorch` `scikit-learn` `image segmentation` `cross-validation` `Docker`
+
+### [EV charging analytics](https://github.com/nikhilkapalavai/ev-charging-analytics)
+
+Why do fast chargers fail in summer, and did a new pricing plan work? I cleaned and analyzed 217,000 charging sessions from a simulated network of 130 chargers.
+
+**Result:** one charger model overheats, failing on 28% of attempts at 95°F or hotter against 9% below 80°F. That costs about $86,000 a year, mostly in repairs.
+
+`SQL` `SQLite` `pandas` `NumPy` `Matplotlib`
+
+## Hackathons and team projects
+
+- **[UnderPressure](https://github.com/ethernetvan/UnderPressure)** won the Presage track at Hacklytics 2026 (Georgia Tech). It's a zombie game that gets easier or harder based on the player's pulse, breathing and facial expression.
+- **[BuildBuddy AI](https://github.com/nikhilkapalavai/UGA-Hacks11)** (UGAHacks 11) picks PC parts for a budget. One AI agent drafts the build, a second looks for problems and a third fixes them. Built with FastAPI, Next.js, Gemini and Vertex AI Search.
+- **[Semantic Course Map](https://ugacogsci.github.io/semantic-course-map/)** is the UGA Cognitive Science Club's interactive map of 14,000 UGA courses, with Orion, a chatbot that recommends classes.
+
+## Skills
+
+- **Languages:** Python, SQL, R, JavaScript, TypeScript
+- **Data science and machine learning:** pandas, NumPy, scikit-learn, XGBoost, PyTorch, Matplotlib, Seaborn, Jupyter
+- **Data platforms:** PostgreSQL, SQLite, Databricks, Snowflake
+- **AI and applications:** LangChain, Vertex AI, FastAPI, React, Docker, GitHub Actions
